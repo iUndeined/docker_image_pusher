@@ -1,1 +1,1 @@
-apache/hive:standalone-metastore-4.2.1
+mysql:8.4.13
